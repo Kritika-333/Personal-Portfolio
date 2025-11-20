@@ -1,0 +1,326 @@
+/* Body Style */
+body {
+  background-color: #d4a6a6; /* White background */
+  color: black; /* Black font */
+  font-family: Aptos, sans-serif; /* Aptos for the general text */
+}
+
+/* Main Header Style */
+.main-header {
+  background-color: #e0c1c1; /* Light gray background for the box */
+  border: 2px solid #000; /* Black border around the box */
+  padding: 20px; /* Space inside the box */
+  text-align: center; /* Center the text */
+  margin: 20px; /* Space outside the box */
+  border-radius: 10px; /* Rounded corners (optional) */
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+/* Resume Section Style */
+.resume {
+  width: 90%;
+  margin: 20px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.resume-section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #3c6e71; /* Deep teal for headings */
+  border-bottom: 2px solid #7a4a4a; /* Underline with soft orange */
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: black; /* Black background for the navigation bar */
+}
+
+nav ul {
+  display: flex; /* Make the ul list a flexbox */
+  justify-content: flex-end; /* Align navigation items to the right */
+  margin: 0;
+  padding: 10px 0; /* Add padding for better spacing */
+  list-style: none; /* Remove bullet points */
+}
+
+nav ul li {
+  margin-left: 20px; /* Space between the list items */
+}
+
+nav a {
+  color: white; /* White font for links */
+  text-decoration: none; /* Remove underline from links */
+  font-family: Aptos, sans-serif;
+  padding: 10px; /* Add padding for better click area */
+}
+
+/* Hover effect on links */
+a:hover {
+  color: #7a4a4a; /* Change link color on hover */
+  text-decoration: underline;
+}
+
+/* Simple Table Style */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+/* Table header */
+th {
+  background-color: #b88484; /* Light pink background */
+  color: #3c6e71; /* Deep teal text color */
+  padding: 12px; /* Add space inside header cells */
+  text-align: left; /* Align header text to the left */
+  border-bottom: 2px solid #7a4a4a; /* Add a line at the bottom to separate header */
+  border: 2px solid #d4a6a6; /* Add a soft pink border around the header */
+  font-size: 16px;
+}
+
+td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #d4a6a6; /* Soft pink border */
+}
+
+tr:nth-child(even) {
+  background-color: #b88484; /* Light pink background for even rows */
+}
+
+tr:nth-child(odd) {
+  background-color: #b88484; /* Lighter peach color for odd rows */
+}
+
+tr:hover {
+  background-color: #b88484; /* Hover effect with a soft gray */
+}
+
+/* Main Content */
+.main {
+  display: flex;
+  align-items: center; /* Vertically center image and intro text */
+  padding: 20px;
+  gap: 20px; /* Space between the image and text */
+}
+
+/* Add these styles to your CSS file */
+a img {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+a:hover img {
+  transform: scale(1.1); /* Slight zoom effect */
+  opacity: 0.8; /* Slight transparency */
+  cursor: pointer; /* Change cursor to indicate clickable */
+}
+
+/* Photo Section */
+.photo {
+  flex-shrink: 0; /* Prevent the image from shrinking */
+}
+
+.photo img {
+  width: 200px; /* Adjust width as needed */
+  height: 200px; /* Make the height the same as width for a perfect circle */
+  border-radius: 50%; /* Make the image round */
+  object-fit: cover; /* Ensures the image scales nicely within the circle */
+  border: 1px solid black; /* Basic border for the photo */
+}
+
+/* Intro Section */
+.intro-text {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+}
+
+/* About Me Section */
+.about p {
+  font-family: "Calibri Light", Arial, sans-serif; /* Calibri Light for about text */
+  background-color: lightgray; /* Light gray background */
+  color: black;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* Contact Form Section */
+#contact-form {
+  width: 90%;
+  margin: 20px auto;
+  background-color: #f9d6d6; /* Light pinkish background that complements #d4a6a6 */
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+#contact-form h2 {
+  font-size: 24px;
+  color: #3c6e71; /* Deep teal for headings */
+  border-bottom: 2px solid #7a4a4a; /* Soft orange underline */
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+#contact-form label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+#contact-form input,
+#contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #ffe5e5; /* Very light pinkish background to complement the contact form */
+}
+
+#contact-form input[type="submit"] {
+  background-color: #b88484; /* Matching background with your theme */
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#contact-form input[type="submit"]:hover {
+  background-color: #b97575; /* Slightly darker shade of #d4a6a6 for hover effect */
+}
+
+/* Contact Information Table */
+#contact-info {
+  width: 90%;
+  margin: 20px auto;
+  background-color: #ffe5e5; /* Very light pinkish background */
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+#contact-info h2 {
+  font-size: 24px;
+  color: #3c6e71; /* Deep teal for headings */
+  border-bottom: 2px solid #7a4a4a; /* Soft orange underline */
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+#contact-info table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#contact-info table th,
+#contact-info table td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+#contact-info table th {
+  background-color: #f9d6d6; /* Light pinkish background for table headers */
+}
+
+/* Footer */
+footer {
+  background-color: black; /* Black footer */
+  color: #ffffff;
+  font-size: 100%; /* Smaller text size */
+  font-style: italic; /* Italic font for copyright */
+  text-align: center;
+  padding: 10px;
+}
+
+footer a {
+  color: white; /* Change email link color to white */
+}
+
+/* Styling for all resume sections */
+.resume-section {
+  padding: 20px;
+  background-color: #d4a6a6; /* Light gray background for sections */
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive Adjustments */
+@media (min-width: 768px) {
+  /* Larger screens (Tablet and up) */
+  h1 {
+    font-size: 36px;
+  }
+
+  .resume {
+    width: 80%;
+    padding: 30px;
+  }
+
+  nav ul {
+    flex-direction: row; /* Horizontal layout for larger screens */
+    justify-content: flex-end;
+  }
+
+  .main {
+    flex-direction: row; /* Side-by-side layout for larger screens */
+  }
+
+  .photo img {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Larger screens (Desktop) */
+  .resume {
+    width: 70%;
+    margin: 30px auto;
+    padding: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Change 1: Adjust h1 font size for smaller screens */
+  h1 {
+    font-size: 24px;
+  }
+
+  /* Change 2: Make navigation items stack vertically */
+  nav ul {
+    flex-direction: column;
+    align-items: center; /* Center navigation links */
+  }
+
+  nav ul li {
+    margin: 10px 0; /* Add space between items */
+  }
+
+  /* Change 3: Resize images for smaller viewports */
+  .photo img {
+    width: 150px;
+    height: 150px;
+  }
+
+  /* Change 4: Adjust padding and width of resume */
+  .resume {
+    width: 95%;
+    padding: 15px;
+  }
+
+  /* Change 5: Reduce footer text size */
+  footer {
+    font-size: 90%; /* Slightly smaller text */
+  }
+}
